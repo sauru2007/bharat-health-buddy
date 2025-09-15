@@ -12,6 +12,9 @@ ENV/
 env/
 .venv/
 
+# Node.js
+node_modules/
+
 # Environment variables
 .env
 
